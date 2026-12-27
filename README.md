@@ -1,4 +1,4 @@
-# Crosstide
+# Crosstide: co-channel and adjacent-channel interference in MATLAB
 
 A MATLAB simulation of two radios getting in each other's way, on the same channel and on the next one.
 
